@@ -28,14 +28,16 @@ Anh Tuan Nguyen - class id:19 - works one the part 2 of lab3<br/>
 
 ## Part 2:
 
-1. Home page <br/>
+1. Home page
+
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/Lab%203/Lab3_Home.PNG)
 
 2. Result <br/>
 Entering the search term and clicking on the search button to show the result.<br/>
 APIs I used:
-  * "https://api.nutritionix.com": to get the nutritional data.
-  * "https://responsivevoice.org/api/": to speak out the searched keyword.
+  * https://api.nutritionix.com: to get the nutritional data.
+  * https://responsivevoice.org/api/: to speak out the searched keyword.
+
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/Lab%203/Lab3_Result.PNG)
 
 ***
