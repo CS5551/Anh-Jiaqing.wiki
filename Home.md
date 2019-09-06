@@ -26,3 +26,9 @@ Anh Tuan Nguyen - class id:19 - works one the part 2 of lab3<br/>
 5. If you click cancel, the username and password will be reset.<br/>
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/3-5.png)
 
+
+***
+
+reference: Angular guide website
+
+Conclusion: In angular we need to band the data, such as password/username etc, band to two sides. And using ng generate component to creat new components in commander is the best way to creat components, because the system will import a lot of things automatically.
