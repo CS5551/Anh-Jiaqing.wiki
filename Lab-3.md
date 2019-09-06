@@ -8,7 +8,7 @@ Anh Tuan Nguyen - class id:19 - works one the part 2 of lab3<br/>
 
 ***
 
-* part1: Login and Register page:<br/>
+* Part1: Login and Register page:<br/>
 
 
 1. Login page<br/>
