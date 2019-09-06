@@ -8,7 +8,7 @@ Anh Tuan Nguyen - class id:19 - works one the part 2 of lab3<br/>
 
 ***
 
-* Part1: Login and Register page:<br/>
+## Part1: Login and Register page:<br/>
 
 
 1. Login page<br/>
@@ -26,9 +26,17 @@ Anh Tuan Nguyen - class id:19 - works one the part 2 of lab3<br/>
 5. If you click cancel, the username and password will be reset.<br/>
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/3-5.png)
 
+## Part 2:
+
+1. Home page <br/>
+![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/Lab%203/Lab3_Home.PNG)
+
+2. Result <br/>
+Entering the search term and clicking on the search button to show the result. <br/>
+![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/Lab%203/Lab3_Result.PNG)
 
 ***
 
-reference: Angular guide website
+Reference: Angular guide website
 
 Conclusion: In angular we need to band the data, such as password/username etc, band to two sides. And using ng generate component to creat new components in commander is the best way to creat components, because the system will import a lot of things automatically.
