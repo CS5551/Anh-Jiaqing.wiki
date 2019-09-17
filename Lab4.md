@@ -29,12 +29,7 @@ The main page is mashup of 2 Web services: Google Knowledge Search and Pixabay I
 Part 3 -- Unit test<br/>
 1.Install karma<br/>
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/4-6.png)<br/>
-
-2.Test whether you have logged in<br/>
-![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/4-5.png)<br/>
-A user shouldn't visit this page without logging in.<br/>
-2.Test LogIn with Mocking by Overriding functions<br/>
-![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/4-7.png)<br/>
-3.Test if the account is successfully created<br/>
-![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/4-8.png)<br/>
-
+2.Karma testing snip<br/>
+![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/4-9.png)<br/>
+3.More unit tests<br/>
+![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/4-10.png)<br/>
