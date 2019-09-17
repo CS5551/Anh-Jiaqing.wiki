@@ -17,7 +17,7 @@ If you donot have an account you can do register.<br/>
 
 ***
 Part 2 -- Main Page<br/>
-The main page is mashup of 2 Web service: Google Knowledge Search and Pixabay Image Search.<br/>
+The main page is mashup of 2 Web services: Google Knowledge Search and Pixabay Image Search.<br/>
 
 1. General Page<br/>
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/Lab%204/Lab4_HomePage.PNG)<br/>
