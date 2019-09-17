@@ -17,7 +17,14 @@ If you donot have an account you can do register.<br/>
 
 ***
 Part 2 -- Main Page<br/>
+The main page is mashup of 2 Web service: Google Knowledge Search and Pixabay Image Search.<br/>
 
+1. General Page<br/>
+![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/Lab%204/Lab4_HomePage.PNG)<br/>
+2. Google Knowledge Search<br/>
+![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/Lab%204/Lab4_KnowledgeSearch.PNG)<br/>
+3. Pixabay Image Search<br/>
+![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/Lab%204/Lab4_ImagesSearch.PNG)<br/>
 ***
 Part 3 -- Unit test<br/>
 1.Install karma<br/>
