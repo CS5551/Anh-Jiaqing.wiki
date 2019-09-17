@@ -33,3 +33,14 @@ Part 3 -- Unit test<br/>
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/4-9.png)<br/>
 3.More unit tests<br/>
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/4-10.png)<br/>
+
+***
+Commit:<br/>
+The installation of ionic and how to start a project of it, also how it makes web and Android/IOS together, which helps us develope it easier. The ionic is based on angular and just makes it into a phone-shaped application. If we use ionic, we will save more time than using and learning Android Studio. But there is also limit to it that we dont have that much components like Android studio and everything needs to be loaded when using, which means you cannot use these apps offline.
+
+***
+Refferences:<br/>
+wiki API<br/>
+Google documents<br/>
+Github link:https://github.com/CS5551/Anh-Jiaqing<br/>
+Youtube link:https://www.youtube.com/watch?v=Ld8zGg1xask
