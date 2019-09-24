@@ -10,6 +10,9 @@ Add the plugin:Notification<br/>
 Added successfully<br/>
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/5-3.png)<br/>
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/5-4.png)<br/>
+Using the same method to add another plugin: Geolocation<br/>
+![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/5-7.png)<br/>
+
 ## 3.Save the results obtained from the step -2 into any of the cloud services like firebase Real Time Database/storageto the user’s respective account such that when he login again it should display the previously stored data.<br/>
 ### Create firebase application<br/>
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/Lab%205/Lab5_firebase_auth.PNG)<br/>
@@ -24,3 +27,6 @@ An item's detail will be saved on Firestore database. Data includes title, descr
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/Lab%205/Lab5_create.PNG)<br/>
 ### Data on Firestore<br/>
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/Lab%205/Lab5_firebase_result.PNG)<br/>
+
+***
+Commit: The plugins help us to build apps with comfortable functions and components which we do not need to write them by ourselves, and the firebase served us with a online database and server to help save and control data we need to use in the application. 
