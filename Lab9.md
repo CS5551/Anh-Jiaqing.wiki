@@ -24,6 +24,12 @@ npm i --save cookie-parser
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/9-1.png)<br/>
 ### home page
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/9-3.png)<br/>
+### cookies
+![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/9-7.png)<br/>
 
+***
+# Conclusion:
+### Using Pug template engine helps us to feel flexible to generate html files with templates.
+It is worthwhile to learn.
 
 
