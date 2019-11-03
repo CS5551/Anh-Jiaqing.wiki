@@ -20,3 +20,8 @@
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/10-8.png)
 ### Open the app in heroku:
 ![](https://github.com/CS5551/Anh-Jiaqing/blob/master/screenshot/10-9.png)
+
+***
+
+# Conclusion
+By using Heroku, we can publish our app online, which means we dont need to host it on our own computer and we can use our app anywhere.
